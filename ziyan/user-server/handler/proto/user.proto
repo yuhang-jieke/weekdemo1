@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package proto;
+
+option go_package = "./";
+
+message CreateReq {
+  string name = 1;
+}
+
+message CreateResp {
+  string message = 1;
+}
+
+service User {
+  rpc Create(CreateReq) returns (CreateResp);
+}
